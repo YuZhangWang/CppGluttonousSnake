@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/61GluttonousSnake` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppGluttonousSnake`](https://github.com/YuZhangWang/CppGluttonousSnake) |
-| 配套博客 | [贪吃蛇控制台游戏](https://yuzhang.wang/project-cpp-gluttonous-snake/) |
+| 配套博客 | [贪吃蛇控制台游戏](https://yuzhang.wang/201-cpp-gluttonous-snake/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ enum class DirectionCode
 
 ## 相关文章
 
-- 博客文章：[贪吃蛇控制台游戏](https://yuzhang.wang/project-cpp-gluttonous-snake/)
+- 博客文章：[贪吃蛇控制台游戏](https://yuzhang.wang/201-cpp-gluttonous-snake/)
 - GitHub 仓库：[CppGluttonousSnake](https://github.com/YuZhangWang/CppGluttonousSnake)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
